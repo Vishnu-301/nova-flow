@@ -45,40 +45,40 @@ const FEATURE_SLIDES: FeatureSlide[] = [
         description:
             'Select any combination of product categories and bundle them into a single custom URL in seconds. Share one link instead of sending dozens of individual photos over chat.',
         renderVisual: () => (
-            <div className="rounded-2xl border border-[#eaeaf2] bg-[#f8f8fc] p-6 text-left dark:border-[#1a2a1e] dark:bg-[#050806]">
-                <div className="flex items-center justify-between border-b border-[#eaeaf2] pb-3 text-xs font-semibold text-[#636171] dark:border-[#1a2a1e] dark:text-[#9FB8A4]">
-                    <span>Category Bundle Setup</span>
-                    <span className="rounded bg-[#e9fbe7] px-2 py-0.5 text-[10px] font-bold text-[#123524] dark:bg-[#123524] dark:text-[#bcf7b7]">
+            <div className="rounded-2xl border border-[#eaeaf2] bg-[#f8f8fc] p-4 text-left sm:p-6 dark:border-[#1a2a1e] dark:bg-[#050806]">
+                <div className="flex items-center justify-between gap-2 border-b border-[#eaeaf2] pb-3 text-xs font-semibold text-[#636171] dark:border-[#1a2a1e] dark:text-[#9FB8A4]">
+                    <span className="truncate">Category Bundle Setup</span>
+                    <span className="shrink-0 rounded bg-[#e9fbe7] px-2 py-0.5 text-[10px] font-bold text-[#123524] dark:bg-[#123524] dark:text-[#bcf7b7]">
                         Compiled
                     </span>
                 </div>
 
                 {/* Simulated Category Selection Pills */}
                 <div className="mt-4 space-y-2">
-                    <div className="flex items-center justify-between rounded-xl border border-[#2f6b3f] bg-white p-3 dark:border-[#bcf7b7] dark:bg-[#0b120d]">
-                        <div className="flex items-center gap-2.5">
-                            <span className="flex size-4 items-center justify-center rounded bg-[#123524] text-white dark:bg-[#bcf7b7] dark:text-[#06140b]">
+                    <div className="flex items-center justify-between gap-2 rounded-xl border border-[#2f6b3f] bg-white p-3 dark:border-[#bcf7b7] dark:bg-[#0b120d]">
+                        <div className="flex min-w-0 items-center gap-2.5">
+                            <span className="flex size-4 shrink-0 items-center justify-center rounded bg-[#123524] text-white dark:bg-[#bcf7b7] dark:text-[#06140b]">
                                 <CheckCircle2 className="size-3" />
                             </span>
-                            <span className="text-sm font-bold text-[#123524] dark:text-[#edf7ef]">
+                            <span className="truncate text-sm font-bold text-[#123524] dark:text-[#edf7ef]">
                                 Handcrafted Waistbeads
                             </span>
                         </div>
-                        <span className="text-xs font-semibold text-[#636171] dark:text-[#9FB8A4]">
+                        <span className="shrink-0 text-xs font-semibold text-[#636171] dark:text-[#9FB8A4]">
                             7 items
                         </span>
                     </div>
 
-                    <div className="flex items-center justify-between rounded-xl border border-[#2f6b3f] bg-white p-3 dark:border-[#bcf7b7] dark:bg-[#0b120d]">
-                        <div className="flex items-center gap-2.5">
-                            <span className="flex size-4 items-center justify-center rounded bg-[#123524] text-white dark:bg-[#bcf7b7] dark:text-[#06140b]">
+                    <div className="flex items-center justify-between gap-2 rounded-xl border border-[#2f6b3f] bg-white p-3 dark:border-[#bcf7b7] dark:bg-[#0b120d]">
+                        <div className="flex min-w-0 items-center gap-2.5">
+                            <span className="flex size-4 shrink-0 items-center justify-center rounded bg-[#123524] text-white dark:bg-[#bcf7b7] dark:text-[#06140b]">
                                 <CheckCircle2 className="size-3" />
                             </span>
-                            <span className="text-sm font-bold text-[#123524] dark:text-[#edf7ef]">
+                            <span className="truncate text-sm font-bold text-[#123524] dark:text-[#edf7ef]">
                                 Stacking Bracelets
                             </span>
                         </div>
-                        <span className="text-xs font-semibold text-[#636171] dark:text-[#9FB8A4]">
+                        <span className="shrink-0 text-xs font-semibold text-[#636171] dark:text-[#9FB8A4]">
                             4 items
                         </span>
                     </div>
@@ -86,15 +86,17 @@ const FEATURE_SLIDES: FeatureSlide[] = [
 
                 {/* Generated URL Box */}
                 <div className="mt-5 rounded-xl border border-[#eaeaf2] bg-white p-3.5 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
-                    <div className="flex items-center justify-between text-xs text-[#636171] dark:text-[#9FB8A4]">
-                        <span>Generated Storefront URL</span>
-                        <div className="flex items-center gap-1 font-bold text-[#2f6b3f] dark:text-[#bcf7b7]">
+                    <div className="flex items-center justify-between gap-2 text-xs text-[#636171] dark:text-[#9FB8A4]">
+                        <span className="truncate">
+                            Generated Storefront URL
+                        </span>
+                        <div className="flex shrink-0 items-center gap-1 font-bold text-[#2f6b3f] dark:text-[#bcf7b7]">
                             <Copy className="size-3" />
                             <span>Ready to Share</span>
                         </div>
                     </div>
-                    <div className="mt-2 flex items-center justify-between rounded-lg bg-[#f4f4fa] px-3 py-2 font-mono text-xs font-bold text-[#123524] dark:bg-[#101a13] dark:text-[#bcf7b7]">
-                        <span className="truncate">
+                    <div className="mt-2 flex items-center justify-between gap-2 rounded-lg bg-[#f4f4fa] px-3 py-2 font-mono text-xs font-bold text-[#123524] dark:bg-[#101a13] dark:text-[#bcf7b7]">
+                        <span className="min-w-0 flex-1 truncate">
                             novaflow.com/your-store/summer-collection
                         </span>
                         <span className="shrink-0 rounded bg-[#e9fbe7] px-2 py-0.5 font-sans text-[10px] font-bold text-[#123524] dark:bg-[#123524] dark:text-[#bcf7b7]">
@@ -106,7 +108,7 @@ const FEATURE_SLIDES: FeatureSlide[] = [
                 {/* Share Channels */}
                 <div className="mt-4 flex flex-wrap items-center justify-between gap-2 text-xs text-[#636171] dark:text-[#9FB8A4]">
                     <span>Quick Share:</span>
-                    <div className="flex items-center gap-2">
+                    <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
                         <span className="rounded-md border border-[#eaeaf2] bg-white px-2 py-1 text-[11px] font-semibold text-[#123524] dark:border-[#1a2a1e] dark:bg-[#0b120d] dark:text-[#edf7ef]">
                             WhatsApp
                         </span>
@@ -129,18 +131,18 @@ const FEATURE_SLIDES: FeatureSlide[] = [
         description:
             'When customers tap your link, they land on a clean, dedicated catalog. No app installations, no accounts to create, and no chaotic clutter — just fast, frictionless viewing.',
         renderVisual: () => (
-            <div className="rounded-2xl border border-[#eaeaf2] bg-[#f8f8fc] p-6 text-left dark:border-[#1a2a1e] dark:bg-[#050806]">
-                <div className="flex items-center justify-between border-b border-[#eaeaf2] pb-3 text-xs font-semibold text-[#636171] dark:border-[#1a2a1e] dark:text-[#9FB8A4]">
-                    <span>Customer Mobile Experience</span>
-                    <span className="font-bold text-[#2f6b3f] dark:text-[#bcf7b7]">
+            <div className="rounded-2xl border border-[#eaeaf2] bg-[#f8f8fc] p-4 text-left sm:p-6 dark:border-[#1a2a1e] dark:bg-[#050806]">
+                <div className="flex items-center justify-between gap-2 border-b border-[#eaeaf2] pb-3 text-xs font-semibold text-[#636171] dark:border-[#1a2a1e] dark:text-[#9FB8A4]">
+                    <span className="truncate">Customer Mobile Experience</span>
+                    <span className="shrink-0 font-bold text-[#2f6b3f] dark:text-[#bcf7b7]">
                         App-Free
                     </span>
                 </div>
 
                 {/* Simulated Storefront Catalog */}
-                <div className="mt-4 rounded-xl border border-[#eaeaf2] bg-white p-4 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
-                    <div className="flex items-center justify-between">
-                        <div>
+                <div className="mt-4 rounded-xl border border-[#eaeaf2] bg-white p-3.5 sm:p-4 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
+                    <div className="flex items-start justify-between gap-3">
+                        <div className="min-w-0">
                             <p className="text-xs font-bold text-[#2f6b3f] uppercase dark:text-[#bcf7b7]">
                                 Curated Drop
                             </p>
@@ -148,13 +150,13 @@ const FEATURE_SLIDES: FeatureSlide[] = [
                                 Summer Artisan Collection
                             </h4>
                         </div>
-                        <span className="rounded-full bg-[#f4f4fa] px-2.5 py-1 text-xs font-bold text-[#123524] dark:bg-[#050806] dark:text-[#edf7ef]">
+                        <span className="shrink-0 rounded-full bg-[#f4f4fa] px-2.5 py-1 text-xs font-bold text-[#123524] dark:bg-[#050806] dark:text-[#edf7ef]">
                             11 Items
                         </span>
                     </div>
 
                     {/* Filter tabs */}
-                    <div className="mt-3 flex gap-1.5">
+                    <div className="mt-3 flex flex-wrap gap-1.5">
                         <span className="rounded-lg bg-[#123524] px-2.5 py-1 text-[11px] font-bold text-white dark:bg-[#bcf7b7] dark:text-[#06140b]">
                             All (11)
                         </span>
@@ -167,16 +169,16 @@ const FEATURE_SLIDES: FeatureSlide[] = [
                     </div>
 
                     {/* Simulated Item Row */}
-                    <div className="mt-4 flex items-center justify-between rounded-lg border border-[#eaeaf2] bg-[#f8f8fc] p-3 dark:border-[#1a2a1e] dark:bg-[#050806]">
-                        <div className="space-y-0.5">
-                            <p className="text-xs font-bold text-[#123524] dark:text-[#edf7ef]">
+                    <div className="mt-4 flex items-center justify-between gap-3 rounded-lg border border-[#eaeaf2] bg-[#f8f8fc] p-3 dark:border-[#1a2a1e] dark:bg-[#050806]">
+                        <div className="min-w-0 space-y-0.5">
+                            <p className="truncate text-xs font-bold text-[#123524] dark:text-[#edf7ef]">
                                 Gold Vancleef Waistbead Set
                             </p>
                             <p className="text-[11px] text-[#636171] dark:text-[#9FB8A4]">
                                 Artisan double-strand with clasp
                             </p>
                         </div>
-                        <div className="text-right">
+                        <div className="shrink-0 text-right">
                             <p className="text-xs font-bold text-[#123524] dark:text-[#edf7ef]">
                                 ₦25,000
                             </p>
@@ -187,7 +189,7 @@ const FEATURE_SLIDES: FeatureSlide[] = [
                     </div>
                 </div>
 
-                <div className="mt-4 flex items-center justify-between text-xs text-[#636171] dark:text-[#9FB8A4]">
+                <div className="mt-4 flex flex-wrap items-center justify-between gap-2 text-xs text-[#636171] dark:text-[#9FB8A4]">
                     <span>Touch-friendly mobile drawer</span>
                     <span className="font-semibold text-[#2f6b3f] dark:text-[#bcf7b7]">
                         Direct WhatsApp order
@@ -204,48 +206,50 @@ const FEATURE_SLIDES: FeatureSlide[] = [
         description:
             'Every generated link tracks visitor activity automatically. See which custom slugs, social drops, and promo campaigns drive real attention from your audience.',
         renderVisual: () => (
-            <div className="rounded-2xl border border-[#eaeaf2] bg-[#f8f8fc] p-6 text-left dark:border-[#1a2a1e] dark:bg-[#050806]">
-                <div className="flex items-center justify-between border-b border-[#eaeaf2] pb-3 text-xs font-semibold text-[#636171] dark:border-[#1a2a1e] dark:text-[#9FB8A4]">
-                    <span>Link Performance Monitor</span>
-                    <span className="font-bold text-emerald-600 dark:text-emerald-400">
+            <div className="rounded-2xl border border-[#eaeaf2] bg-[#f8f8fc] p-4 text-left sm:p-6 dark:border-[#1a2a1e] dark:bg-[#050806]">
+                <div className="flex items-center justify-between gap-2 border-b border-[#eaeaf2] pb-3 text-xs font-semibold text-[#636171] dark:border-[#1a2a1e] dark:text-[#9FB8A4]">
+                    <span className="truncate">Link Performance Monitor</span>
+                    <span className="shrink-0 font-bold text-emerald-600 dark:text-emerald-400">
                         ● Active Tracking
                     </span>
                 </div>
 
                 {/* Metric Summary Cards */}
                 <div className="mt-4 grid grid-cols-2 gap-3">
-                    <div className="rounded-xl border border-[#eaeaf2] bg-white p-3 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
+                    <div className="min-w-0 rounded-xl border border-[#eaeaf2] bg-white p-3 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
                         <span className="text-[11px] text-[#636171] dark:text-[#9FB8A4]">
                             Total Link Clicks
                         </span>
-                        <p className="mt-1 text-2xl font-black text-[#123524] dark:text-[#edf7ef]">
+                        <p className="mt-1 text-xl font-black text-[#123524] sm:text-2xl dark:text-[#edf7ef]">
                             1,420
                         </p>
                     </div>
-                    <div className="rounded-xl border border-[#eaeaf2] bg-white p-3 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
+                    <div className="min-w-0 rounded-xl border border-[#eaeaf2] bg-white p-3 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
                         <span className="text-[11px] text-[#636171] dark:text-[#9FB8A4]">
                             Top Performing Link
                         </span>
-                        <p className="mt-1 truncate text-base font-black text-[#2f6b3f] dark:text-[#bcf7b7]">
+                        <p className="mt-1 truncate text-sm font-black text-[#2f6b3f] sm:text-base dark:text-[#bcf7b7]">
                             /summer-drop
                         </p>
                     </div>
                 </div>
 
                 {/* Click Distribution Bars */}
-                <div className="mt-4 rounded-xl border border-[#eaeaf2] bg-white p-4 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
-                    <div className="flex items-center justify-between text-xs font-bold text-[#123524] dark:text-[#edf7ef]">
+                <div className="mt-4 rounded-xl border border-[#eaeaf2] bg-white p-3.5 sm:p-4 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-[#123524] dark:text-[#edf7ef]">
                         <span>Campaign Click Breakdown</span>
                         <span className="text-[#636171] dark:text-[#9FB8A4]">
                             75% conversion
                         </span>
                     </div>
 
-                    <div className="mt-3 space-y-2">
+                    <div className="mt-3 space-y-2.5">
                         <div>
-                            <div className="flex justify-between text-[11px] text-[#636171] dark:text-[#9FB8A4]">
-                                <span>/exclusive-waist-beads</span>
-                                <span className="font-bold text-[#123524] dark:text-[#edf7ef]">
+                            <div className="flex items-center justify-between gap-2 text-[11px] text-[#636171] dark:text-[#9FB8A4]">
+                                <span className="min-w-0 truncate">
+                                    /exclusive-waist-beads
+                                </span>
+                                <span className="shrink-0 font-bold text-[#123524] dark:text-[#edf7ef]">
                                     75% (1,065 clicks)
                                 </span>
                             </div>
@@ -255,9 +259,11 @@ const FEATURE_SLIDES: FeatureSlide[] = [
                         </div>
 
                         <div>
-                            <div className="flex justify-between text-[11px] text-[#636171] dark:text-[#9FB8A4]">
-                                <span>/stacking-bracelets</span>
-                                <span className="font-bold text-[#123524] dark:text-[#edf7ef]">
+                            <div className="flex items-center justify-between gap-2 text-[11px] text-[#636171] dark:text-[#9FB8A4]">
+                                <span className="min-w-0 truncate">
+                                    /stacking-bracelets
+                                </span>
+                                <span className="shrink-0 font-bold text-[#123524] dark:text-[#edf7ef]">
                                     25% (355 clicks)
                                 </span>
                             </div>
@@ -278,48 +284,48 @@ const FEATURE_SLIDES: FeatureSlide[] = [
         description:
             'Keep customer expectations accurate. Set stock numbers per product and get warned when high-demand bestsellers drop low, so you restock before losing buyers.',
         renderVisual: () => (
-            <div className="rounded-2xl border border-[#eaeaf2] bg-[#f8f8fc] p-6 text-left dark:border-[#1a2a1e] dark:bg-[#050806]">
-                <div className="flex items-center justify-between border-b border-[#eaeaf2] pb-3 text-xs font-semibold text-[#636171] dark:border-[#1a2a1e] dark:text-[#9FB8A4]">
-                    <span>Inventory Level Monitor</span>
-                    <span className="rounded bg-[#e9fbe7] px-2 py-0.5 text-[10px] font-bold text-[#123524] dark:bg-[#123524] dark:text-[#bcf7b7]">
+            <div className="rounded-2xl border border-[#eaeaf2] bg-[#f8f8fc] p-4 text-left sm:p-6 dark:border-[#1a2a1e] dark:bg-[#050806]">
+                <div className="flex items-center justify-between gap-2 border-b border-[#eaeaf2] pb-3 text-xs font-semibold text-[#636171] dark:border-[#1a2a1e] dark:text-[#9FB8A4]">
+                    <span className="truncate">Inventory Level Monitor</span>
+                    <span className="shrink-0 rounded bg-[#e9fbe7] px-2 py-0.5 text-[10px] font-bold text-[#123524] dark:bg-[#123524] dark:text-[#bcf7b7]">
                         Auto-Synced
                     </span>
                 </div>
 
                 {/* Stock Items Display */}
                 <div className="mt-4 space-y-2.5">
-                    <div className="flex items-center justify-between rounded-xl border border-[#eaeaf2] bg-white p-3 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
-                        <div>
-                            <p className="text-xs font-bold text-[#123524] dark:text-[#edf7ef]">
+                    <div className="flex items-center justify-between gap-3 rounded-xl border border-[#eaeaf2] bg-white p-3 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
+                        <div className="min-w-0">
+                            <p className="truncate text-xs font-bold text-[#123524] dark:text-[#edf7ef]">
                                 Gold Beaded Waistband
                             </p>
                             <p className="text-[11px] text-[#636171] dark:text-[#9FB8A4]">
                                 Waistbeads
                             </p>
                         </div>
-                        <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-bold text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-400">
+                        <span className="shrink-0 rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-bold text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-400">
                             18 in stock
                         </span>
                     </div>
 
-                    <div className="flex items-center justify-between rounded-xl border border-[#ffb545]/40 bg-white p-3 dark:border-[#ffb545]/30 dark:bg-[#0b120d]">
-                        <div>
-                            <p className="text-xs font-bold text-[#123524] dark:text-[#edf7ef]">
+                    <div className="flex items-center justify-between gap-3 rounded-xl border border-[#ffb545]/40 bg-white p-3 dark:border-[#ffb545]/30 dark:bg-[#0b120d]">
+                        <div className="min-w-0">
+                            <p className="truncate text-xs font-bold text-[#123524] dark:text-[#edf7ef]">
                                 WHIMSY Glow Bracelet
                             </p>
                             <p className="text-[11px] text-[#636171] dark:text-[#9FB8A4]">
                                 Bracelets
                             </p>
                         </div>
-                        <span className="rounded-full bg-amber-50 px-2.5 py-0.5 text-xs font-bold text-amber-700 dark:bg-amber-950/60 dark:text-amber-400">
+                        <span className="shrink-0 rounded-full bg-amber-50 px-2.5 py-0.5 text-xs font-bold text-amber-700 dark:bg-amber-950/60 dark:text-amber-400">
                             Only 2 left
                         </span>
                     </div>
                 </div>
 
                 {/* Automated Notification Banner */}
-                <div className="mt-4 flex items-center gap-2.5 rounded-xl border border-amber-200 bg-amber-50/70 p-3 text-xs text-amber-900 dark:border-amber-900/50 dark:bg-amber-950/30 dark:text-amber-300">
-                    <Bell className="size-4 shrink-0 text-amber-600 dark:text-amber-400" />
+                <div className="mt-4 flex items-start gap-2.5 rounded-xl border border-amber-200 bg-amber-50/70 p-3 text-xs text-amber-900 sm:items-center dark:border-amber-900/50 dark:bg-amber-950/30 dark:text-amber-300">
+                    <Bell className="mt-0.5 size-4 shrink-0 text-amber-600 sm:mt-0 dark:text-amber-400" />
                     <span>
                         <strong>Low Stock Alert:</strong> "WHIMSY Glow Bracelet"
                         has 2 remaining units.
@@ -336,20 +342,20 @@ const FEATURE_SLIDES: FeatureSlide[] = [
         description:
             'Every seller operates within their own isolated data partition. Your inventory, customer links, analytics, and revenue numbers are strictly private to your store.',
         renderVisual: () => (
-            <div className="rounded-2xl border border-[#eaeaf2] bg-[#f8f8fc] p-6 text-left dark:border-[#1a2a1e] dark:bg-[#050806]">
-                <div className="flex items-center justify-between border-b border-[#eaeaf2] pb-3 text-xs font-semibold text-[#636171] dark:border-[#1a2a1e] dark:text-[#9FB8A4]">
-                    <span>Security & Tenant Scoping</span>
-                    <span className="font-bold text-[#2f6b3f] dark:text-[#bcf7b7]">
+            <div className="rounded-2xl border border-[#eaeaf2] bg-[#f8f8fc] p-4 text-left sm:p-6 dark:border-[#1a2a1e] dark:bg-[#050806]">
+                <div className="flex items-center justify-between gap-2 border-b border-[#eaeaf2] pb-3 text-xs font-semibold text-[#636171] dark:border-[#1a2a1e] dark:text-[#9FB8A4]">
+                    <span className="truncate">Security & Tenant Scoping</span>
+                    <span className="shrink-0 font-bold text-[#2f6b3f] dark:text-[#bcf7b7]">
                         100% Isolated
                     </span>
                 </div>
 
                 {/* Tenant Diagram */}
                 <div className="mt-4 space-y-2.5">
-                    <div className="flex items-center justify-between rounded-xl border border-[#2f6b3f] bg-white p-3.5 dark:border-[#bcf7b7] dark:bg-[#0b120d]">
-                        <div className="flex items-center gap-2.5">
-                            <ShieldCheck className="size-5 text-[#2f6b3f] dark:text-[#bcf7b7]" />
-                            <div>
+                    <div className="flex items-center justify-between gap-3 rounded-xl border border-[#2f6b3f] bg-white p-3.5 dark:border-[#bcf7b7] dark:bg-[#0b120d]">
+                        <div className="flex min-w-0 items-center gap-2.5">
+                            <ShieldCheck className="size-5 shrink-0 text-[#2f6b3f] dark:text-[#bcf7b7]" />
+                            <div className="min-w-0">
                                 <p className="text-xs font-bold text-[#123524] dark:text-[#edf7ef]">
                                     Seller Tenant Partition
                                 </p>
@@ -358,15 +364,15 @@ const FEATURE_SLIDES: FeatureSlide[] = [
                                 </p>
                             </div>
                         </div>
-                        <span className="font-mono text-xs font-bold text-[#2f6b3f] dark:text-[#bcf7b7]">
+                        <span className="shrink-0 font-mono text-xs font-bold text-[#2f6b3f] dark:text-[#bcf7b7]">
                             Strict Scope
                         </span>
                     </div>
 
-                    <div className="flex items-center justify-between rounded-xl border border-[#eaeaf2] bg-white p-3.5 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
-                        <div className="flex items-center gap-2.5">
-                            <Globe className="size-5 text-[#636171] dark:text-[#9FB8A4]" />
-                            <div>
+                    <div className="flex items-center justify-between gap-3 rounded-xl border border-[#eaeaf2] bg-white p-3.5 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
+                        <div className="flex min-w-0 items-center gap-2.5">
+                            <Globe className="size-5 shrink-0 text-[#636171] dark:text-[#9FB8A4]" />
+                            <div className="min-w-0">
                                 <p className="text-xs font-bold text-[#123524] dark:text-[#edf7ef]">
                                     Custom Slugs & Public Route
                                 </p>
@@ -375,13 +381,13 @@ const FEATURE_SLIDES: FeatureSlide[] = [
                                 </p>
                             </div>
                         </div>
-                        <span className="font-mono text-xs text-[#636171] dark:text-[#9FB8A4]">
+                        <span className="shrink-0 font-mono text-xs text-[#636171] dark:text-[#9FB8A4]">
                             Verified Route
                         </span>
                     </div>
                 </div>
 
-                <div className="mt-4 flex items-center justify-between text-xs text-[#636171] dark:text-[#9FB8A4]">
+                <div className="mt-4 flex flex-wrap items-center justify-between gap-2 text-xs text-[#636171] dark:text-[#9FB8A4]">
                     <span>SSL Encrypted Transmission</span>
                     <span className="font-semibold text-[#123524] dark:text-[#edf7ef]">
                         Zero Cross-Seller Data Leak
@@ -471,12 +477,15 @@ export default function Welcome() {
         <>
             <Head title="Nova Flow — Compile & Share Products in Curated Storefront Links" />
 
-            <div className="min-h-screen bg-[#f4f4fa] font-sans text-[#1c1a24] selection:bg-[#bcf7b7] selection:text-[#123524] dark:bg-[#050806] dark:text-[#edf7ef]">
+            <div className="min-h-screen overflow-x-clip bg-[#f4f4fa] font-sans text-[#1c1a24] selection:bg-[#bcf7b7] selection:text-[#123524] dark:bg-[#050806] dark:text-[#edf7ef]">
                 {/* Navigation Header */}
                 <header className="sticky top-0 z-50 border-b border-[#eaeaf2] bg-[#f4f4fa]/95 backdrop-blur-sm dark:border-[#1a2a1e] dark:bg-[#050806]/95">
-                    <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+                    <div className="mx-auto flex h-18 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
                         {/* Logo */}
-                        <Link href="/" className="flex items-center gap-2">
+                        <Link
+                            href="/"
+                            className="flex shrink-0 items-center gap-2"
+                        >
                             <AppLogo
                                 textClassName="text-[#123524] dark:text-[#edf7ef]"
                                 iconClassName="size-9"
@@ -512,13 +521,13 @@ export default function Welcome() {
                         </nav>
 
                         {/* Auth Navigation */}
-                        <div className="hidden items-center gap-3 sm:flex">
+                        <div className="hidden items-center gap-3 md:flex">
                             <button
                                 type="button"
                                 onClick={toggleAppearance}
                                 aria-label={`Switch to ${nextAppearance} mode`}
                                 title={`Switch to ${nextAppearance} mode`}
-                                className="hidden rounded-xl p-2.5 text-[#123524] transition-colors hover:bg-[#eaeaf2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f6b3f] md:inline-flex dark:text-[#edf7ef] dark:hover:bg-[#1a2a1e] dark:focus-visible:outline-[#bcf7b7]"
+                                className="inline-flex rounded-xl p-2.5 text-[#123524] transition-colors hover:bg-[#eaeaf2] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2f6b3f] dark:text-[#edf7ef] dark:hover:bg-[#1a2a1e] dark:focus-visible:outline-[#bcf7b7]"
                             >
                                 <AppearanceIcon className="size-5" />
                             </button>
@@ -643,18 +652,17 @@ export default function Welcome() {
                 </header>
 
                 {/* Hero Section */}
-                <section className="border-b border-[#eaeaf2] bg-[#f4f4fa] pt-14 pb-18 sm:pt-20 sm:pb-24 dark:border-[#1a2a1e] dark:bg-[#050806]">
+                <section className="border-b border-[#eaeaf2] bg-[#f4f4fa] pt-10 pb-14 sm:pt-20 sm:pb-24 dark:border-[#1a2a1e] dark:bg-[#050806]">
                     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-                        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+                        <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
                             {/* Left Column: Core Proposition */}
-                            <div className="space-y-6 lg:col-span-7">
-
-                                <h1 className="text-4xl font-extrabold tracking-tight text-[#123524] sm:text-6xl lg:text-[62px] lg:leading-[1.1] dark:text-[#edf7ef]">
+                            <div className="min-w-0 space-y-6 lg:col-span-7">
+                                <h1 className="text-[32px] leading-[1.15] font-extrabold tracking-tight text-[#123524] sm:text-5xl lg:text-[62px] lg:leading-[1.1] dark:text-[#edf7ef]">
                                     Compile products into curated links. Share
                                     your storefront anywhere.
                                 </h1>
 
-                                <p className="max-w-2xl text-lg leading-relaxed text-[#636171] sm:text-xl dark:text-[#9FB8A4]">
+                                <p className="max-w-2xl text-base leading-relaxed text-[#636171] sm:text-xl dark:text-[#9FB8A4]">
                                     Nova Flow gives sellers their own branded
                                     digital storefronts with an effortless way
                                     to organize inventory: select categories,
@@ -663,11 +671,11 @@ export default function Welcome() {
                                 </p>
 
                                 {/* Action Buttons */}
-                                <div className="flex flex-wrap items-center gap-4 pt-2">
+                                <div className="flex flex-col gap-3 pt-2 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
                                     {auth.user ? (
                                         <Link
                                             href={dashboard()}
-                                            className="inline-flex items-center gap-2.5 rounded-xl bg-[#123524] px-7 py-4 text-base font-bold text-white shadow-sm hover:bg-[#1a4430] dark:bg-[#bcf7b7] dark:text-[#06140b] dark:hover:bg-[#a6ec9f]"
+                                            className="inline-flex w-full items-center justify-center gap-2.5 rounded-xl bg-[#123524] px-6 py-3.5 text-base font-bold text-white shadow-sm hover:bg-[#1a4430] sm:w-auto sm:px-7 sm:py-4 dark:bg-[#bcf7b7] dark:text-[#06140b] dark:hover:bg-[#a6ec9f]"
                                         >
                                             <LayoutGrid className="size-5" />
                                             <span>Open Dashboard</span>
@@ -676,7 +684,7 @@ export default function Welcome() {
                                         <>
                                             <Link
                                                 href={register()}
-                                                className="inline-flex items-center gap-2.5 rounded-xl bg-[#123524] px-7 py-4 text-base font-bold text-white shadow-sm hover:bg-[#1a4430] dark:bg-[#bcf7b7] dark:text-[#06140b] dark:hover:bg-[#a6ec9f]"
+                                                className="inline-flex w-full items-center justify-center gap-2.5 rounded-xl bg-[#123524] px-6 py-3.5 text-base font-bold text-white shadow-sm hover:bg-[#1a4430] sm:w-auto sm:px-7 sm:py-4 dark:bg-[#bcf7b7] dark:text-[#06140b] dark:hover:bg-[#a6ec9f]"
                                             >
                                                 <span>
                                                     Start your store free
@@ -685,7 +693,7 @@ export default function Welcome() {
                                             </Link>
                                             <a
                                                 href="#features-carousel"
-                                                className="inline-flex items-center gap-2 rounded-xl border border-[#eaeaf2] bg-white px-6 py-4 text-base font-bold text-[#123524] shadow-sm hover:border-[#123524] dark:border-[#1a2a1e] dark:bg-[#0b120d] dark:text-[#edf7ef]"
+                                                className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-[#eaeaf2] bg-white px-6 py-3.5 text-base font-bold text-[#123524] shadow-sm hover:border-[#123524] sm:w-auto sm:py-4 dark:border-[#1a2a1e] dark:bg-[#0b120d] dark:text-[#edf7ef]"
                                             >
                                                 <Layers className="size-5 text-[#2f6b3f] dark:text-[#bcf7b7]" />
                                                 <span>Explore Features</span>
@@ -695,10 +703,10 @@ export default function Welcome() {
                                 </div>
 
                                 {/* Three Solid Core Highlights */}
-                                <div className="grid grid-cols-1 gap-4 border-t border-[#eaeaf2] pt-4 sm:grid-cols-3 dark:border-[#1a2a1e]">
+                                <div className="grid grid-cols-1 gap-3 border-t border-[#eaeaf2] pt-5 sm:grid-cols-3 sm:gap-4 dark:border-[#1a2a1e]">
                                     <div className="rounded-xl border border-[#eaeaf2] bg-white p-3.5 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
                                         <div className="flex items-center gap-2 text-xs font-bold text-[#2f6b3f] dark:text-[#bcf7b7]">
-                                            <CheckCircle2 className="size-4" />
+                                            <CheckCircle2 className="size-4 shrink-0" />
                                             <span>Multi-Category</span>
                                         </div>
                                         <p className="mt-1 text-xs text-[#636171] dark:text-[#9FB8A4]">
@@ -708,7 +716,7 @@ export default function Welcome() {
                                     </div>
                                     <div className="rounded-xl border border-[#eaeaf2] bg-white p-3.5 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
                                         <div className="flex items-center gap-2 text-xs font-bold text-[#2f6b3f] dark:text-[#bcf7b7]">
-                                            <CheckCircle2 className="size-4" />
+                                            <CheckCircle2 className="size-4 shrink-0" />
                                             <span>Click Tracking</span>
                                         </div>
                                         <p className="mt-1 text-xs text-[#636171] dark:text-[#9FB8A4]">
@@ -717,7 +725,7 @@ export default function Welcome() {
                                     </div>
                                     <div className="rounded-xl border border-[#eaeaf2] bg-white p-3.5 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
                                         <div className="flex items-center gap-2 text-xs font-bold text-[#2f6b3f] dark:text-[#bcf7b7]">
-                                            <CheckCircle2 className="size-4" />
+                                            <CheckCircle2 className="size-4 shrink-0" />
                                             <span>Zero Bloat</span>
                                         </div>
                                         <p className="mt-1 text-xs text-[#636171] dark:text-[#9FB8A4]">
@@ -728,76 +736,78 @@ export default function Welcome() {
                             </div>
 
                             {/* Right Column: Platform Overview Card */}
-                            <div className="lg:col-span-5">
-                                <div className="rounded-3xl border border-[#eaeaf2] bg-white p-6 shadow-sm dark:border-[#1a2a1e] dark:bg-[#0b120d]">
-                                    <div className="flex items-center justify-between border-b border-[#eaeaf2] pb-4 dark:border-[#1a2a1e]">
-                                        <div className="flex items-center gap-2">
-                                            <div className="flex size-8 items-center justify-center rounded-lg bg-[#123524] text-sm font-extrabold text-[#bcf7b7]">
+                            <div className="min-w-0 lg:col-span-5">
+                                <div className="rounded-2xl border border-[#eaeaf2] bg-white p-4 shadow-sm sm:rounded-3xl sm:p-6 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
+                                    <div className="flex items-center justify-between gap-3 border-b border-[#eaeaf2] pb-4 dark:border-[#1a2a1e]">
+                                        <div className="flex min-w-0 items-center gap-2.5">
+                                            <div className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-[#123524] text-sm font-extrabold text-[#bcf7b7]">
                                                 NF
                                             </div>
-                                            <div>
-                                                <p className="text-sm font-bold text-[#123524] dark:text-[#edf7ef]">
+                                            <div className="min-w-0">
+                                                <p className="truncate text-sm font-bold text-[#123524] dark:text-[#edf7ef]">
                                                     Nova Flow Storefront
                                                 </p>
-                                                <p className="text-[11px] text-[#636171] dark:text-[#9FB8A4]">
+                                                <p className="truncate text-[11px] text-[#636171] dark:text-[#9FB8A4]">
                                                     Boutique Creator Suite
                                                 </p>
                                             </div>
                                         </div>
-                                        <span className="rounded-full bg-[#e9fbe7] px-2.5 py-1 text-xs font-bold text-[#123524] dark:bg-[#123524] dark:text-[#bcf7b7]">
+                                        <span className="shrink-0 rounded-full bg-[#e9fbe7] px-2.5 py-1 text-[11px] font-bold whitespace-nowrap text-[#123524] sm:text-xs dark:bg-[#123524] dark:text-[#bcf7b7]">
                                             ● Live Engine
                                         </span>
                                     </div>
 
                                     {/* Feature Cards Grid */}
-                                    <div className="mt-5 grid grid-cols-2 gap-3">
-                                        <div className="rounded-xl border border-[#eaeaf2] bg-[#f4f4fa] p-3.5 dark:border-[#1a2a1e] dark:bg-[#050806]">
+                                    <div className="mt-4 grid grid-cols-2 gap-2.5 sm:mt-5 sm:gap-3">
+                                        <div className="min-w-0 rounded-xl border border-[#eaeaf2] bg-[#f4f4fa] p-3 sm:p-3.5 dark:border-[#1a2a1e] dark:bg-[#050806]">
                                             <span className="text-xs text-[#636171] dark:text-[#9FB8A4]">
                                                 Link Engine
                                             </span>
-                                            <p className="mt-1 text-sm font-bold text-[#123524] dark:text-[#edf7ef]">
+                                            <p className="mt-1 text-[13px] font-bold text-[#123524] sm:text-sm dark:text-[#edf7ef]">
                                                 Category Bundles
                                             </p>
                                         </div>
-                                        <div className="rounded-xl border border-[#eaeaf2] bg-[#f4f4fa] p-3.5 dark:border-[#1a2a1e] dark:bg-[#050806]">
+                                        <div className="min-w-0 rounded-xl border border-[#eaeaf2] bg-[#f4f4fa] p-3 sm:p-3.5 dark:border-[#1a2a1e] dark:bg-[#050806]">
                                             <span className="text-xs text-[#636171] dark:text-[#9FB8A4]">
                                                 Storefronts
                                             </span>
-                                            <p className="mt-1 text-sm font-bold text-[#123524] dark:text-[#edf7ef]">
+                                            <p className="mt-1 text-[13px] font-bold text-[#123524] sm:text-sm dark:text-[#edf7ef]">
                                                 Mobile First
                                             </p>
                                         </div>
-                                        <div className="rounded-xl border border-[#eaeaf2] bg-[#f4f4fa] p-3.5 dark:border-[#1a2a1e] dark:bg-[#050806]">
+                                        <div className="min-w-0 rounded-xl border border-[#eaeaf2] bg-[#f4f4fa] p-3 sm:p-3.5 dark:border-[#1a2a1e] dark:bg-[#050806]">
                                             <span className="text-xs text-[#636171] dark:text-[#9FB8A4]">
                                                 Analytics
                                             </span>
-                                            <p className="mt-1 text-sm font-bold text-[#123524] dark:text-[#edf7ef]">
+                                            <p className="mt-1 text-[13px] font-bold text-[#123524] sm:text-sm dark:text-[#edf7ef]">
                                                 Live Click Counts
                                             </p>
                                         </div>
-                                        <div className="rounded-xl border border-[#eaeaf2] bg-[#f4f4fa] p-3.5 dark:border-[#1a2a1e] dark:bg-[#050806]">
+                                        <div className="min-w-0 rounded-xl border border-[#eaeaf2] bg-[#f4f4fa] p-3 sm:p-3.5 dark:border-[#1a2a1e] dark:bg-[#050806]">
                                             <span className="text-xs text-[#636171] dark:text-[#9FB8A4]">
                                                 Inventory
                                             </span>
-                                            <p className="mt-1 text-sm font-bold text-[#2f6b3f] dark:text-[#bcf7b7]">
+                                            <p className="mt-1 text-[13px] font-bold text-[#2f6b3f] sm:text-sm dark:text-[#bcf7b7]">
                                                 Auto Stock Warnings
                                             </p>
                                         </div>
                                     </div>
 
                                     {/* Active Link Item Preview */}
-                                    <div className="mt-4 rounded-xl border border-[#eaeaf2] bg-[#f4f4fa] p-3.5 dark:border-[#1a2a1e] dark:bg-[#050806]">
-                                        <div className="flex items-center justify-between text-xs font-semibold text-[#636171] dark:text-[#9FB8A4]">
-                                            <span>Clean Link Compiling</span>
-                                            <span className="text-[#2f6b3f] dark:text-[#bcf7b7]">
+                                    <div className="mt-4 rounded-xl border border-[#eaeaf2] bg-[#f4f4fa] p-3 sm:p-3.5 dark:border-[#1a2a1e] dark:bg-[#050806]">
+                                        <div className="flex items-center justify-between gap-2 text-xs font-semibold text-[#636171] dark:text-[#9FB8A4]">
+                                            <span className="truncate">
+                                                Clean Link Compiling
+                                            </span>
+                                            <span className="shrink-0 text-[#2f6b3f] dark:text-[#bcf7b7]">
                                                 One URL
                                             </span>
                                         </div>
-                                        <div className="mt-2 flex items-center justify-between rounded-lg border border-[#eaeaf2] bg-white px-3 py-2 font-mono text-xs text-[#123524] dark:border-[#1a2a1e] dark:bg-[#0b120d] dark:text-[#edf7ef]">
-                                            <span>
+                                        <div className="mt-2 flex items-center justify-between gap-2 rounded-lg border border-[#eaeaf2] bg-white px-3 py-2 font-mono text-xs text-[#123524] dark:border-[#1a2a1e] dark:bg-[#0b120d] dark:text-[#edf7ef]">
+                                            <span className="min-w-0 flex-1 truncate">
                                                 novaflow.com/your-store/summer-drop
                                             </span>
-                                            <span className="rounded bg-[#e9fbe7] px-2 py-0.5 font-sans text-[10px] font-bold text-[#123524] dark:bg-[#123524] dark:text-[#bcf7b7]">
+                                            <span className="shrink-0 rounded bg-[#e9fbe7] px-2 py-0.5 font-sans text-[10px] font-bold text-[#123524] dark:bg-[#123524] dark:text-[#bcf7b7]">
                                                 Ready
                                             </span>
                                         </div>
@@ -811,7 +821,7 @@ export default function Welcome() {
                 {/* Section: Redesigned Core Features Slide/Carousel Showcase (No Site Data, Pure Visual Feature Slides) */}
                 <section
                     id="features-carousel"
-                    className="border-b border-[#eaeaf2] bg-white py-20 sm:py-28 dark:border-[#1a2a1e] dark:bg-[#08100a]"
+                    className="border-b border-[#eaeaf2] bg-white py-14 sm:py-28 dark:border-[#1a2a1e] dark:bg-[#08100a]"
                 >
                     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
@@ -823,7 +833,7 @@ export default function Welcome() {
                                 <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-[#123524] sm:text-5xl dark:text-[#edf7ef]">
                                     What Nova Flow offers your business.
                                 </h2>
-                                <p className="mt-4 text-lg text-[#636171] dark:text-[#9FB8A4]">
+                                <p className="mt-4 text-base text-[#636171] sm:text-lg dark:text-[#9FB8A4]">
                                     Explore the five pillar features that power
                                     the Nova Flow commerce experience.
                                 </p>
@@ -868,10 +878,11 @@ export default function Welcome() {
                                     key={slide.id}
                                     type="button"
                                     onClick={() => setCurrentSlideIndex(idx)}
-                                    className={`rounded-xl px-4 py-2 text-xs font-bold transition ${currentSlideIndex === idx
+                                    className={`rounded-xl px-3 py-2 text-xs font-bold transition sm:px-4 ${
+                                        currentSlideIndex === idx
                                             ? 'bg-[#123524] text-white shadow-sm dark:bg-[#bcf7b7] dark:text-[#06140b]'
                                             : 'border border-[#eaeaf2] bg-white text-[#636171] hover:text-[#123524] dark:border-[#1a2a1e] dark:bg-[#0b120d] dark:text-[#9FB8A4] dark:hover:text-[#edf7ef]'
-                                        }`}
+                                    }`}
                                 >
                                     {slide.tabLabel}
                                 </button>
@@ -879,10 +890,10 @@ export default function Welcome() {
                         </div>
 
                         {/* Active Feature Slide Presentation (No site data, purely visual representation of capability) */}
-                        <div className="mt-10 rounded-3xl border border-[#eaeaf2] bg-[#f4f4fa] p-8 sm:p-12 lg:p-14 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
-                            <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
+                        <div className="mt-8 rounded-2xl border border-[#eaeaf2] bg-[#f4f4fa] p-4 sm:mt-10 sm:rounded-3xl sm:p-10 lg:p-14 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
+                            <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-14">
                                 {/* Slide Text Content (Left) */}
-                                <div className="space-y-5 lg:col-span-6">
+                                <div className="min-w-0 space-y-4 sm:space-y-5 lg:col-span-6">
                                     <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-1 text-xs font-bold text-[#2f6b3f] shadow-sm dark:bg-[#123524] dark:text-[#bcf7b7]">
                                         {activeSlide.badge}
                                     </span>
@@ -894,26 +905,26 @@ export default function Welcome() {
                                     </p>
 
                                     {/* Action Footnote */}
-                                    <div className="flex items-center gap-4 pt-2 text-xs font-bold text-[#123524] dark:text-[#edf7ef]">
+                                    <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 pt-2 text-xs font-bold text-[#123524] dark:text-[#edf7ef]">
                                         <div className="flex items-center gap-1.5 text-[#2f6b3f] dark:text-[#bcf7b7]">
-                                            <CheckCircle2 className="size-4" />
+                                            <CheckCircle2 className="size-4 shrink-0" />
                                             <span>
                                                 Integrated in all accounts
                                             </span>
                                         </div>
-                                        <span>·</span>
+                                        <span aria-hidden="true">·</span>
                                         <span>No setup fees</span>
                                     </div>
                                 </div>
 
                                 {/* Slide Visual Illustration (Right) */}
-                                <div className="lg:col-span-6">
+                                <div className="min-w-0 lg:col-span-6">
                                     {activeSlide.renderVisual()}
                                 </div>
                             </div>
 
                             {/* Carousel Indicator Dots */}
-                            <div className="mt-10 flex items-center justify-center gap-2 border-t border-[#eaeaf2] pt-6 dark:border-[#1a2a1e]">
+                            <div className="mt-8 flex items-center justify-center gap-2 border-t border-[#eaeaf2] pt-5 sm:mt-10 sm:pt-6 dark:border-[#1a2a1e]">
                                 {FEATURE_SLIDES.map((_, idx) => (
                                     <button
                                         key={idx}
@@ -921,10 +932,11 @@ export default function Welcome() {
                                         onClick={() =>
                                             setCurrentSlideIndex(idx)
                                         }
-                                        className={`size-2.5 rounded-full transition-all ${currentSlideIndex === idx
+                                        className={`size-2.5 rounded-full transition-all ${
+                                            currentSlideIndex === idx
                                                 ? 'w-8 bg-[#123524] dark:bg-[#bcf7b7]'
                                                 : 'bg-[#eaeaf2] hover:bg-[#636171] dark:bg-[#1a2a1e]'
-                                            }`}
+                                        }`}
                                         aria-label={`Go to slide ${idx + 1}`}
                                     />
                                 ))}
@@ -936,7 +948,7 @@ export default function Welcome() {
                 {/* Section: Creative Storefronts & Real-World Use Cases */}
                 <section
                     id="storefronts"
-                    className="border-b border-[#eaeaf2] bg-[#f4f4fa] py-20 sm:py-28 dark:border-[#1a2a1e] dark:bg-[#050806]"
+                    className="border-b border-[#eaeaf2] bg-[#f4f4fa] py-14 sm:py-28 dark:border-[#1a2a1e] dark:bg-[#050806]"
                 >
                     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                         <div className="max-w-3xl">
@@ -948,7 +960,7 @@ export default function Welcome() {
                                 How sellers use compiled links to sell more with
                                 less friction.
                             </h2>
-                            <p className="mt-4 text-lg text-[#636171] dark:text-[#9FB8A4]">
+                            <p className="mt-4 text-base text-[#636171] sm:text-lg dark:text-[#9FB8A4]">
                                 Nova Flow isn't just an inventory grid. It is an
                                 agile link engine built for modern social
                                 sellers, pop-up artisans, and boutique creators.
@@ -956,25 +968,25 @@ export default function Welcome() {
                         </div>
 
                         {/* 4 Creative Storefront Use Case Cards */}
-                        <div className="mt-14 grid gap-8 md:grid-cols-2">
+                        <div className="mt-10 grid gap-6 sm:mt-14 sm:gap-8 md:grid-cols-2">
                             {STOREFRONT_USE_CASES.map((item, idx) => {
                                 const Icon = item.icon;
 
                                 return (
                                     <div
                                         key={idx}
-                                        className="rounded-3xl border border-[#eaeaf2] bg-white p-8 shadow-sm dark:border-[#1a2a1e] dark:bg-[#0b120d]"
+                                        className="min-w-0 rounded-2xl border border-[#eaeaf2] bg-white p-6 shadow-sm sm:rounded-3xl sm:p-8 dark:border-[#1a2a1e] dark:bg-[#0b120d]"
                                     >
-                                        <div className="flex items-center justify-between">
-                                            <div className="flex size-11 items-center justify-center rounded-xl bg-[#e9fbe7] text-[#123524] dark:bg-[#123524] dark:text-[#bcf7b7]">
+                                        <div className="flex items-center justify-between gap-3">
+                                            <div className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-[#e9fbe7] text-[#123524] dark:bg-[#123524] dark:text-[#bcf7b7]">
                                                 <Icon className="size-5" />
                                             </div>
-                                            <span className="rounded-full bg-[#f4f4fa] px-3 py-1 text-xs font-bold text-[#123524] dark:bg-[#050806] dark:text-[#edf7ef]">
+                                            <span className="shrink-0 rounded-full bg-[#f4f4fa] px-3 py-1 text-xs font-bold text-[#123524] dark:bg-[#050806] dark:text-[#edf7ef]">
                                                 {item.badge}
                                             </span>
                                         </div>
 
-                                        <h3 className="mt-5 text-2xl font-bold text-[#123524] dark:text-[#edf7ef]">
+                                        <h3 className="mt-5 text-xl font-bold text-[#123524] sm:text-2xl dark:text-[#edf7ef]">
                                             {item.title}
                                         </h3>
 
@@ -993,13 +1005,13 @@ export default function Welcome() {
 
                                         {/* Link & Outcome */}
                                         <div className="mt-6 border-t border-[#eaeaf2] pt-5 dark:border-[#1a2a1e]">
-                                            <div className="flex items-center justify-between font-mono text-xs text-[#123524] dark:text-[#edf7ef]">
-                                                <span className="truncate font-bold text-[#2f6b3f] dark:text-[#bcf7b7]">
+                                            <div className="flex items-center justify-between gap-2 font-mono text-xs text-[#123524] dark:text-[#edf7ef]">
+                                                <span className="min-w-0 flex-1 truncate font-bold text-[#2f6b3f] dark:text-[#bcf7b7]">
                                                     {item.slug}
                                                 </span>
                                             </div>
-                                            <div className="mt-2 flex items-center gap-2 text-xs font-medium text-[#636171] dark:text-[#9FB8A4]">
-                                                <CheckCircle2 className="size-4 text-[#2f6b3f] dark:text-[#bcf7b7]" />
+                                            <div className="mt-2 flex items-start gap-2 text-xs font-medium text-[#636171] sm:items-center dark:text-[#9FB8A4]">
+                                                <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#2f6b3f] sm:mt-0 dark:text-[#bcf7b7]" />
                                                 <span>{item.actionLabel}</span>
                                             </div>
                                         </div>
@@ -1013,7 +1025,7 @@ export default function Welcome() {
                 {/* Section: Improved Multi-Device Prototypes (NO Dark Backgrounds) */}
                 <section
                     id="prototypes"
-                    className="border-b border-[#eaeaf2] bg-white py-20 sm:py-28 dark:border-[#1a2a1e] dark:bg-[#08100a]"
+                    className="border-b border-[#eaeaf2] bg-white py-14 sm:py-28 dark:border-[#1a2a1e] dark:bg-[#08100a]"
                 >
                     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                         <div className="mx-auto max-w-3xl text-center">
@@ -1023,65 +1035,86 @@ export default function Welcome() {
                             <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-[#123524] sm:text-5xl dark:text-[#edf7ef]">
                                 Clean, seamless design on every device.
                             </h2>
-                            <p className="mt-4 text-lg text-[#636171] dark:text-[#9FB8A4]">
+                            <p className="mt-4 text-base text-[#636171] sm:text-lg dark:text-[#9FB8A4]">
                                 From comprehensive desktop management to fast
                                 on-the-go tablet counters and mobile customer
                                 storefronts.
                             </p>
 
                             {/* Clean Standard Device Switcher */}
-                            <div className="mt-8 inline-flex items-center gap-2 rounded-2xl border border-[#eaeaf2] bg-[#f4f4fa] p-1.5 dark:border-[#1a2a1e] dark:bg-[#050806]">
+                            <div className="mt-8 grid w-full grid-cols-3 gap-1.5 rounded-2xl border border-[#eaeaf2] bg-[#f4f4fa] p-1.5 sm:inline-flex sm:w-auto sm:items-center sm:gap-2 dark:border-[#1a2a1e] dark:bg-[#050806]">
                                 <button
                                     type="button"
                                     onClick={() => setActiveDevice('desktop')}
-                                    className={`inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-bold transition ${activeDevice === 'desktop'
+                                    className={`inline-flex items-center justify-center gap-1.5 rounded-xl px-2.5 py-2.5 text-xs font-bold transition sm:gap-2 sm:px-5 sm:text-sm ${
+                                        activeDevice === 'desktop'
                                             ? 'bg-white text-[#123524] shadow-sm dark:bg-[#123524] dark:text-[#bcf7b7]'
                                             : 'text-[#636171] hover:text-[#123524] dark:text-[#9FB8A4] dark:hover:text-[#edf7ef]'
-                                        }`}
+                                    }`}
                                 >
-                                    <Monitor className="size-4" />
-                                    <span>Desktop Dashboard</span>
+                                    <Monitor className="size-4 shrink-0" />
+                                    <span>
+                                        Desktop
+                                        <span className="hidden sm:inline">
+                                            {' '}
+                                            Dashboard
+                                        </span>
+                                    </span>
                                 </button>
                                 <button
                                     type="button"
                                     onClick={() => setActiveDevice('tablet')}
-                                    className={`inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-bold transition ${activeDevice === 'tablet'
+                                    className={`inline-flex items-center justify-center gap-1.5 rounded-xl px-2.5 py-2.5 text-xs font-bold transition sm:gap-2 sm:px-5 sm:text-sm ${
+                                        activeDevice === 'tablet'
                                             ? 'bg-white text-[#123524] shadow-sm dark:bg-[#123524] dark:text-[#bcf7b7]'
                                             : 'text-[#636171] hover:text-[#123524] dark:text-[#9FB8A4] dark:hover:text-[#edf7ef]'
-                                        }`}
+                                    }`}
                                 >
-                                    <Tablet className="size-4" />
-                                    <span>Tablet (Clean Mockup)</span>
+                                    <Tablet className="size-4 shrink-0" />
+                                    <span>
+                                        Tablet
+                                        <span className="hidden sm:inline">
+                                            {' '}
+                                            (Clean Mockup)
+                                        </span>
+                                    </span>
                                 </button>
                                 <button
                                     type="button"
                                     onClick={() => setActiveDevice('mobile')}
-                                    className={`inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-bold transition ${activeDevice === 'mobile'
+                                    className={`inline-flex items-center justify-center gap-1.5 rounded-xl px-2.5 py-2.5 text-xs font-bold transition sm:gap-2 sm:px-5 sm:text-sm ${
+                                        activeDevice === 'mobile'
                                             ? 'bg-white text-[#123524] shadow-sm dark:bg-[#123524] dark:text-[#bcf7b7]'
                                             : 'text-[#636171] hover:text-[#123524] dark:text-[#9FB8A4] dark:hover:text-[#edf7ef]'
-                                        }`}
+                                    }`}
                                 >
-                                    <Smartphone className="size-4" />
-                                    <span>Mobile Phone (Clean Mockup)</span>
+                                    <Smartphone className="size-4 shrink-0" />
+                                    <span>
+                                        Mobile
+                                        <span className="hidden sm:inline">
+                                            {' '}
+                                            Phone (Clean Mockup)
+                                        </span>
+                                    </span>
                                 </button>
                             </div>
                         </div>
 
                         {/* Device Frame Display (Transparent Clean Mockups — Zero Dark Box Wrapping) */}
-                        <div className="mt-12 flex justify-center">
+                        <div className="mt-10 flex justify-center sm:mt-12">
                             {/* Desktop View */}
                             {activeDevice === 'desktop' && (
                                 <div className="w-full max-w-5xl rounded-2xl border border-[#eaeaf2] bg-white p-2 shadow-sm dark:border-[#1a2a1e] dark:bg-[#0b120d]">
-                                    <div className="flex items-center justify-between border-b border-[#eaeaf2] px-4 py-2.5 dark:border-[#1a2a1e]">
-                                        <div className="flex gap-1.5">
+                                    <div className="flex items-center justify-between gap-2 border-b border-[#eaeaf2] px-3 py-2 sm:px-4 sm:py-2.5 dark:border-[#1a2a1e]">
+                                        <div className="flex shrink-0 gap-1.5">
                                             <span className="size-2.5 rounded-full bg-[#eaeaf2] dark:bg-[#1a2a1e]" />
                                             <span className="size-2.5 rounded-full bg-[#eaeaf2] dark:bg-[#1a2a1e]" />
                                             <span className="size-2.5 rounded-full bg-[#eaeaf2] dark:bg-[#1a2a1e]" />
                                         </div>
-                                        <span className="rounded bg-[#f4f4fa] px-4 py-0.5 font-mono text-xs text-[#636171] dark:bg-[#050806] dark:text-[#9FB8A4]">
+                                        <span className="min-w-0 truncate rounded bg-[#f4f4fa] px-2.5 py-0.5 font-mono text-[11px] text-[#636171] sm:px-4 sm:text-xs dark:bg-[#050806] dark:text-[#9FB8A4]">
                                             https://novaflow.com/dashboard
                                         </span>
-                                        <span className="text-xs font-semibold text-[#2f6b3f] dark:text-[#bcf7b7]">
+                                        <span className="hidden shrink-0 text-xs font-semibold text-[#2f6b3f] sm:inline dark:text-[#bcf7b7]">
                                             Desktop Suite
                                         </span>
                                     </div>
@@ -1095,15 +1128,15 @@ export default function Welcome() {
 
                             {/* Tablet View (Clean transparent mockup — no dark devtools background) */}
                             {activeDevice === 'tablet' && (
-                                <div className="flex flex-col items-center">
-                                    <div className="rounded-3xl border border-[#eaeaf2] bg-[#f4f4fa] p-6 shadow-sm dark:border-[#1a2a1e] dark:bg-[#050806]">
+                                <div className="flex w-full flex-col items-center">
+                                    <div className="max-w-full rounded-2xl border border-[#eaeaf2] bg-[#f4f4fa] p-4 shadow-sm sm:rounded-3xl sm:p-6 dark:border-[#1a2a1e] dark:bg-[#050806]">
                                         <img
                                             src="/images/novaflow-homepage/novaflowtablet-clean.png"
                                             alt="Nova Flow Tablet Clean View"
-                                            className="max-h-[720px] w-auto object-contain drop-shadow-md"
+                                            className="max-h-[520px] w-auto max-w-full object-contain drop-shadow-md sm:max-h-[720px]"
                                         />
                                     </div>
-                                    <p className="mt-4 text-xs font-medium text-[#636171] dark:text-[#9FB8A4]">
+                                    <p className="mt-4 text-center text-xs font-medium text-[#636171] dark:text-[#9FB8A4]">
                                         Full tablet layout with collapsible
                                         sidebar and touch-friendly controls.
                                     </p>
@@ -1112,15 +1145,15 @@ export default function Welcome() {
 
                             {/* Mobile View (Clean transparent mockup — no dark devtools background) */}
                             {activeDevice === 'mobile' && (
-                                <div className="flex flex-col items-center">
-                                    <div className="rounded-3xl border border-[#eaeaf2] bg-[#f4f4fa] p-6 shadow-sm dark:border-[#1a2a1e] dark:bg-[#050806]">
+                                <div className="flex w-full flex-col items-center">
+                                    <div className="max-w-full rounded-2xl border border-[#eaeaf2] bg-[#f4f4fa] p-4 shadow-sm sm:rounded-3xl sm:p-6 dark:border-[#1a2a1e] dark:bg-[#050806]">
                                         <img
                                             src="/images/novaflow-homepage/novsflowmobile-clean.png"
                                             alt="Nova Flow Mobile Clean View"
-                                            className="max-h-[640px] w-auto object-contain drop-shadow-md"
+                                            className="max-h-[480px] w-auto max-w-full object-contain drop-shadow-md sm:max-h-[640px]"
                                         />
                                     </div>
-                                    <p className="mt-4 text-xs font-medium text-[#636171] dark:text-[#9FB8A4]">
+                                    <p className="mt-4 text-center text-xs font-medium text-[#636171] dark:text-[#9FB8A4]">
                                         Lightweight mobile storefront with
                                         instant category tabs and click
                                         tracking.
@@ -1134,7 +1167,7 @@ export default function Welcome() {
                 {/* Section: How It Works */}
                 <section
                     id="how"
-                    className="border-b border-[#eaeaf2] bg-[#f4f4fa] py-20 sm:py-28 dark:border-[#1a2a1e] dark:bg-[#050806]"
+                    className="border-b border-[#eaeaf2] bg-[#f4f4fa] py-14 sm:py-28 dark:border-[#1a2a1e] dark:bg-[#050806]"
                 >
                     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                         <div className="mx-auto max-w-2xl text-center">
@@ -1145,19 +1178,19 @@ export default function Welcome() {
                                 From product setup to first click in three
                                 moves.
                             </h2>
-                            <p className="mt-3 text-lg text-[#636171] dark:text-[#9FB8A4]">
+                            <p className="mt-3 text-base text-[#636171] sm:text-lg dark:text-[#9FB8A4]">
                                 A straightforward workflow designed so you can
                                 start sharing curated links within minutes of
                                 signing up.
                             </p>
                         </div>
 
-                        <div className="mt-16 grid gap-8 md:grid-cols-3">
-                            <div className="rounded-3xl border border-[#eaeaf2] bg-white p-8 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
+                        <div className="mt-10 grid gap-6 sm:mt-16 sm:gap-8 md:grid-cols-3">
+                            <div className="rounded-2xl border border-[#eaeaf2] bg-white p-6 sm:rounded-3xl sm:p-8 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
                                 <span className="flex size-10 items-center justify-center rounded-xl bg-[#123524] font-mono text-sm font-bold text-[#bcf7b7] dark:bg-[#bcf7b7] dark:text-[#06140b]">
                                     01
                                 </span>
-                                <h3 className="mt-6 text-2xl font-bold text-[#123524] dark:text-[#edf7ef]">
+                                <h3 className="mt-5 text-xl font-bold text-[#123524] sm:mt-6 sm:text-2xl dark:text-[#edf7ef]">
                                     List & categorize products
                                 </h3>
                                 <p className="mt-3 text-sm leading-relaxed text-[#636171] dark:text-[#9FB8A4]">
@@ -1167,11 +1200,11 @@ export default function Welcome() {
                                 </p>
                             </div>
 
-                            <div className="rounded-3xl border border-[#eaeaf2] bg-white p-8 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
+                            <div className="rounded-2xl border border-[#eaeaf2] bg-white p-6 sm:rounded-3xl sm:p-8 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
                                 <span className="flex size-10 items-center justify-center rounded-xl bg-[#123524] font-mono text-sm font-bold text-[#bcf7b7] dark:bg-[#bcf7b7] dark:text-[#06140b]">
                                     02
                                 </span>
-                                <h3 className="mt-6 text-2xl font-bold text-[#123524] dark:text-[#edf7ef]">
+                                <h3 className="mt-5 text-xl font-bold text-[#123524] sm:mt-6 sm:text-2xl dark:text-[#edf7ef]">
                                     Compile categories into a link
                                 </h3>
                                 <p className="mt-3 text-sm leading-relaxed text-[#636171] dark:text-[#9FB8A4]">
@@ -1181,11 +1214,11 @@ export default function Welcome() {
                                 </p>
                             </div>
 
-                            <div className="rounded-3xl border border-[#eaeaf2] bg-white p-8 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
+                            <div className="rounded-2xl border border-[#eaeaf2] bg-white p-6 sm:rounded-3xl sm:p-8 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
                                 <span className="flex size-10 items-center justify-center rounded-xl bg-[#123524] font-mono text-sm font-bold text-[#bcf7b7] dark:bg-[#bcf7b7] dark:text-[#06140b]">
                                     03
                                 </span>
-                                <h3 className="mt-6 text-2xl font-bold text-[#123524] dark:text-[#edf7ef]">
+                                <h3 className="mt-5 text-xl font-bold text-[#123524] sm:mt-6 sm:text-2xl dark:text-[#edf7ef]">
                                     Share & track traffic live
                                 </h3>
                                 <p className="mt-3 text-sm leading-relaxed text-[#636171] dark:text-[#9FB8A4]">
@@ -1199,9 +1232,9 @@ export default function Welcome() {
                 </section>
 
                 {/* Section: Refined Light Pre-Footer CTA (Light, Airy, Standard Style) */}
-                <section className="border-b border-[#eaeaf2] bg-[#f4f4fa] py-16 sm:py-24 dark:border-[#1a2a1e] dark:bg-[#050806]">
+                <section className="border-b border-[#eaeaf2] bg-[#f4f4fa] py-12 sm:py-24 dark:border-[#1a2a1e] dark:bg-[#050806]">
                     <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-                        <div className="rounded-3xl border border-[#eaeaf2] bg-white p-10 text-center shadow-sm sm:p-16 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
+                        <div className="rounded-2xl border border-[#eaeaf2] bg-white p-6 text-center shadow-sm sm:rounded-3xl sm:p-16 dark:border-[#1a2a1e] dark:bg-[#0b120d]">
                             <span className="inline-flex items-center gap-1.5 rounded-full bg-[#e9fbe7] px-3.5 py-1 text-xs font-bold tracking-wider text-[#123524] uppercase dark:bg-[#123524] dark:text-[#bcf7b7]">
                                 START YOUR SHOWCASE
                             </span>
@@ -1215,11 +1248,11 @@ export default function Welcome() {
                                 Nova Flow. Free to start, zero setup bloat.
                             </p>
 
-                            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+                            <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
                                 {auth.user ? (
                                     <Link
                                         href={dashboard()}
-                                        className="inline-flex items-center gap-2 rounded-xl bg-[#123524] px-8 py-4 text-base font-bold text-white shadow-sm hover:bg-[#1a4430] dark:bg-[#bcf7b7] dark:text-[#06140b] dark:hover:bg-[#a6ec9f]"
+                                        className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#123524] px-6 py-3.5 text-base font-bold text-white shadow-sm hover:bg-[#1a4430] sm:w-auto sm:px-8 sm:py-4 dark:bg-[#bcf7b7] dark:text-[#06140b] dark:hover:bg-[#a6ec9f]"
                                     >
                                         <LayoutGrid className="size-5" />
                                         <span>Go to your Dashboard</span>
@@ -1228,7 +1261,7 @@ export default function Welcome() {
                                     <>
                                         <Link
                                             href={register()}
-                                            className="inline-flex items-center gap-2 rounded-xl bg-[#123524] px-8 py-4 text-base font-bold text-white shadow-sm hover:bg-[#1a4430] dark:bg-[#bcf7b7] dark:text-[#06140b] dark:hover:bg-[#a6ec9f]"
+                                            className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#123524] px-6 py-3.5 text-base font-bold text-white shadow-sm hover:bg-[#1a4430] sm:w-auto sm:px-8 sm:py-4 dark:bg-[#bcf7b7] dark:text-[#06140b] dark:hover:bg-[#a6ec9f]"
                                         >
                                             <span>
                                                 Create your seller account
@@ -1237,7 +1270,7 @@ export default function Welcome() {
                                         </Link>
                                         <Link
                                             href={login()}
-                                            className="inline-flex items-center gap-2 rounded-xl border border-[#eaeaf2] bg-[#f4f4fa] px-8 py-4 text-base font-bold text-[#123524] shadow-sm hover:bg-[#eaeaf2] dark:border-[#1a2a1e] dark:bg-[#050806] dark:text-[#edf7ef]"
+                                            className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-[#eaeaf2] bg-[#f4f4fa] px-6 py-3.5 text-base font-bold text-[#123524] shadow-sm hover:bg-[#eaeaf2] sm:w-auto sm:px-8 sm:py-4 dark:border-[#1a2a1e] dark:bg-[#050806] dark:text-[#edf7ef]"
                                         >
                                             <span>Sign in</span>
                                         </Link>
@@ -1249,10 +1282,10 @@ export default function Welcome() {
                 </section>
 
                 {/* Professional Light Footer (Light, Airy, Standard Clean Style) */}
-                <footer className="bg-white pt-16 pb-12 dark:bg-[#050806]">
+                <footer className="bg-white pt-12 pb-10 sm:pt-16 sm:pb-12 dark:bg-[#050806]">
                     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                         {/* Top Section: Brand + Navigation Columns */}
-                        <div className="grid gap-12 lg:grid-cols-12">
+                        <div className="grid gap-10 sm:gap-12 lg:grid-cols-12">
                             {/* Brand Column (Span 4) */}
                             <div className="space-y-4 lg:col-span-4">
                                 <AppLogo
@@ -1276,7 +1309,7 @@ export default function Welcome() {
                             </div>
 
                             {/* 4 Navigation Columns (Span 8) */}
-                            <div className="grid grid-cols-2 gap-8 sm:grid-cols-4 lg:col-span-8">
+                            <div className="grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-4 sm:gap-8 lg:col-span-8">
                                 {/* Column 1: Platform */}
                                 <div className="space-y-3.5">
                                     <h4 className="text-xs font-bold tracking-wider text-[#123524] uppercase dark:text-[#edf7ef]">
@@ -1438,16 +1471,16 @@ export default function Welcome() {
                         </div>
 
                         {/* Bottom Copyright & Status Bar */}
-                        <div className="mt-14 flex flex-col gap-4 border-t border-[#eaeaf2] pt-8 text-xs text-[#716f81] sm:flex-row sm:items-center sm:justify-between dark:border-[#1a2a1e] dark:text-[#9FB8A4]">
+                        <div className="mt-10 flex flex-col gap-4 border-t border-[#eaeaf2] pt-8 text-xs text-[#716f81] sm:mt-14 sm:flex-row sm:items-center sm:justify-between dark:border-[#1a2a1e] dark:text-[#9FB8A4]">
                             <p>
                                 © {new Date().getFullYear()} Nova Flow Inc. All
                                 rights reserved.
                             </p>
-                            <div className="flex items-center gap-6">
+                            <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 sm:gap-x-6">
                                 <span>Multi-Tenant Architecture</span>
-                                <span>·</span>
+                                <span aria-hidden="true">·</span>
                                 <span>Category-First Commerce</span>
-                                <span>·</span>
+                                <span aria-hidden="true">·</span>
                                 <span>Boutique Storefronts</span>
                             </div>
                         </div>
